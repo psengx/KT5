@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\psengx\\Documents\\ithube\\proghub\\KT5\\FormKT\\FormKT.csproj": {}
+    "E:\\хаб\\proghub\\csh2\\KT5\\FormKT\\FormKT.csproj": {}
   },
   "projects": {
-    "C:\\Users\\psengx\\Documents\\ithube\\proghub\\KT5\\FormKT\\FormKT.csproj": {
+    "E:\\хаб\\proghub\\csh2\\KT5\\FormKT\\FormKT.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\psengx\\Documents\\ithube\\proghub\\KT5\\FormKT\\FormKT.csproj",
+        "projectUniqueName": "E:\\хаб\\proghub\\csh2\\KT5\\FormKT\\FormKT.csproj",
         "projectName": "FormKT",
-        "projectPath": "C:\\Users\\psengx\\Documents\\ithube\\proghub\\KT5\\FormKT\\FormKT.csproj",
-        "packagesPath": "C:\\Users\\psengx\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\psengx\\Documents\\ithube\\proghub\\KT5\\FormKT\\obj\\",
+        "projectPath": "E:\\хаб\\proghub\\csh2\\KT5\\FormKT\\FormKT.csproj",
+        "packagesPath": "C:\\Users\\Дарья\\.nuget\\packages\\",
+        "outputPath": "E:\\хаб\\proghub\\csh2\\KT5\\FormKT\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\psengx\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Дарья\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

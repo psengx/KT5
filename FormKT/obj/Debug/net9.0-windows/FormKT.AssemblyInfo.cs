@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FormKT")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+14bdcc481ab5f6e6e0d9f904686eb5f9c9ef3283")]
 [assembly: System.Reflection.AssemblyProductAttribute("FormKT")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FormKT")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

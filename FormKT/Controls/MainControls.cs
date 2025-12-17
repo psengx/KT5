@@ -16,7 +16,7 @@ public partial class Form1 : Form
         };
         logInButton.Click += (s, e) =>
         {
-            logInForm.Show();  
+            logInForm.ShowDialog();  
         };
 
         signInButton = new Button()
@@ -28,7 +28,7 @@ public partial class Form1 : Form
         };
         signInButton.Click += (s, e) =>
         {
-            signInForm.Show();  
+            signInForm.ShowDialog();  
         };
 
         Controls.AddRange([logInButton, signInButton]);

@@ -1,25 +1,52 @@
-public static class Interface
+public class InterfaceControls : UserControl
 {
-    private static Label title = new Label()
+    private Label title;
+    
+    private Label enterName;
+    private TextBox name;
+    public TextBox Name { get => name; }
+
+    private Label enterEmail;
+    private TextBox email;
+    public TextBox Email { get => email; }
+
+    public InterfaceControls()
     {
-        Location = new Point(20, 20),
-        AutoSize = true,
-        Text = "Добро пожаловать!",
-        Font = new Font("Consolas", 20)
-    };
-    private static Label enterName = new Label()
+        InitializeControls();
+    }
+    private void InitializeControls()
     {
-        Location = new Point(20, 60),
-        AutoSize = true,
-        Text = "Введите имя"
-    };
-    private static Label enterEmail = new Label()
-    {
-        Location = new Point(20, 110),
-        AutoSize = true,
-        Text = "Введите email"  
-    };
-    public static Control[] interfaceControls() {
-        return [title, enterName, enterEmail];
+        AutoSize = true;
+
+        title = new Label()
+        {
+            Location = new Point(20, 20),
+            AutoSize = true,
+            Text = "Добро пожаловать!",
+            Font = new Font("Consolas", 20)
+        };
+        enterName = new Label()
+        {
+            Location = new Point(20, 60),
+            AutoSize = true,
+            Text = "Введите имя"
+        };
+        name = new TextBox()
+        {
+            Location = new Point(20, 80),
+            Size = new Size(200, 50),
+        };
+        enterEmail = new Label()
+        {
+            Location = new Point(20, 110),
+            AutoSize = true,
+            Text = "Введите email"
+        };
+        email = new TextBox()
+        {
+            Location = new Point(20, 130),
+            Size = new Size(200, 50),
+        };
+        Controls.AddRange(title, enterEmail, enterName, name, email);
     }
 }
